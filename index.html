@@ -1,0 +1,547 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>Milestash · Mileage log for Android</title>
+<meta name="description" content="Log the miles you drive for work, for a tax deduction or a mileage reimbursement. Tap Start to record. Offline, no account, free, no ads.">
+<link rel="canonical" href="https://luanitvn.github.io/milestash-site/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Milestash">
+<meta property="og:title" content="Milestash · Mileage log for Android">
+<meta property="og:description" content="Tap Start, drive, and Milestash logs the miles. Offline, no account, free, no ads.">
+<meta property="og:url" content="https://luanitvn.github.io/milestash-site/">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/site.css">
+<script>document.documentElement.className += ' js';</script>
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="Milestash home"><img src="assets/logo.svg" alt="" width="32" height="32"><span>Milestash</span></a>
+    <nav class="links" aria-label="Main">
+      <a href="#how">How it works</a>
+      <a href="#features">Features</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn sm" href="#get">Get the app</a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ hero ============ -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow t-cap-12 reveal"><span class="dot" aria-hidden="true"></span>Mileage log for Android</p>
+        <h1 id="hero-title" class="reveal" style="--d:.08s">Every mile, <span class="hl">logged and counted.</span></h1>
+        <p class="lead reveal" style="--d:.16s">Log the miles you drive for work, for a tax deduction or a mileage reimbursement. Tap Start when you drive. Milestash records the route, adds up the miles and builds the report.</p>
+        <div class="cta reveal" style="--d:.24s">
+          <a class="gplay" href="https://play.google.com/store/apps/details?id=saveit.com.tracker.milestash">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5Z" fill="currentColor"/></svg>
+            <span><small>Coming soon to</small><b>Google Play</b></span>
+          </a>
+          <p class="soon">Free · No ads · No account</p>
+        </div>
+        <ul class="ticks reveal" style="--d:.32s">
+          <li>100% offline</li>
+          <li>One-tap Start and Stop</li>
+          <li>PDF and CSV reports</li>
+        </ul>
+      </div>
+
+      <figure class="stage is-saved reveal" style="--d:.2s" data-play data-miles="14.2" data-rate="0.70">
+        <figcaption class="sr">Demo of a trip: tap Start, the route draws itself on the map while the odometer rolls up to 14.2 miles and an estimated $9.94 deduction, then the trip is saved as Business, Client visit.</figcaption>
+        <div class="map" aria-hidden="true">
+          <svg class="mp" viewBox="0 0 540 470" preserveAspectRatio="xMidYMid slice">
+            <rect class="ground" width="540" height="470"/>
+            <rect class="park" x="98" y="166" width="88" height="100" rx="12"/>
+            <path class="water" d="M470 300c26 26 60 30 90 18v170H400c22-60 30-130 70-188Z"/>
+            <g class="roads">
+              <path class="wide" d="M80 -20V500"/>
+              <path d="M-20 282H560"/>
+              <path d="M-20 150H560"/>
+              <path d="M200 -20V500"/>
+              <path d="M440 -20V300"/>
+              <path d="M-20 420H560"/>
+              <path d="M300 500 560 330"/>
+              <path class="wide" d="M196 282c36 0 62-12 86-34 26-24 40-52 52-88 10-30 28-48 62-54L560 82"/>
+            </g>
+            <g class="lanes">
+              <path d="M80 -20V500"/>
+              <path d="M-20 282H560"/>
+              <path d="M196 282c36 0 62-12 86-34 26-24 40-52 52-88 10-30 28-48 62-54L560 82"/>
+              <path d="M-20 420H560"/>
+            </g>
+            <path class="route-glow" pathLength="1" d="M80 392V282h116c36 0 62-12 86-34 26-24 40-52 52-88 10-30 28-48 62-54l56-6"/>
+            <path class="route" pathLength="1" d="M80 392V282h116c36 0 62-12 86-34 26-24 40-52 52-88 10-30 28-48 62-54l56-6"/>
+            <path class="route-flow" d="M80 392V282h116c36 0 62-12 86-34 26-24 40-52 52-88 10-30 28-48 62-54l56-6"/>
+            <circle class="start-pt" cx="80" cy="392" r="9"/>
+            <circle class="end-pt" cx="452" cy="100" r="7"/>
+            <g class="car" transform="translate(452 100)">
+              <circle class="car-pulse" r="10"/>
+              <circle class="car-dot" r="9"/>
+            </g>
+          </svg>
+          <div class="status">
+            <span class="pill t-button-14">
+              <span class="p-ready"><i></i>Ready</span>
+              <span class="p-rec"><i></i>Recording</span>
+              <span class="p-saved"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Trip saved</span>
+            </span>
+            <span class="gps t-num-12">GPS ±6 m</span>
+          </div>
+        </div>
+        <div class="saved-chip" aria-hidden="true"><span class="badge biz">BIZ</span>Client visit · $0.70/mi</div>
+        <div class="odo-card" aria-hidden="true">
+          <span class="t-cap muted">Distance · miles</span>
+          <div class="odo">
+            <span class="cell" data-pow="2">0</span><span class="cell" data-pow="1">1</span><span class="cell" data-pow="0">4</span><span class="sep">.</span><span class="cell frac" data-pow="-1">2</span>
+          </div>
+          <div class="odo-meta">
+            <span class="t-cap muted">Business</span>
+            <span class="deduct"><span data-money>+$9.94</span>&nbsp;est.</span>
+          </div>
+        </div>
+        <div class="start-wrap" aria-hidden="true">
+          <svg class="start-ring" viewBox="0 0 240 240"><circle class="r1" cx="120" cy="120" r="118"/><circle class="r2" cx="120" cy="120" r="104"/></svg>
+          <div class="start">
+            <span class="ic">
+              <svg class="ic-play" viewBox="0 0 24 24"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5Z"/></svg>
+              <svg class="ic-stop" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="3"/></svg>
+            </span>
+            <span class="lbl"><span class="l-start">START</span><span class="l-stop">STOP</span></span>
+            <small>Tap to log a trip</small>
+          </div>
+        </div>
+        <div class="float f1" aria-hidden="true"><span class="badge biz">BIZ</span>Home → Riverside Clinic</div>
+        <div class="float f2" aria-hidden="true"><span class="badge per">OFFLINE</span>No account needed</div>
+      </figure>
+    </div>
+
+    <div class="facts">
+      <div class="fact reveal"><b>1 tap</b><span>to start a trip, one more to stop it</span></div>
+      <div class="fact reveal" style="--d:.08s"><b>0 accounts</b><span>Your trips stay on your phone</span></div>
+      <div class="fact reveal" style="--d:.16s"><b>$0</b><span>Free. No ads, no in-app purchases</span></div>
+      <div class="fact reveal" style="--d:.24s"><b>PDF + CSV</b><span>Reports for your accountant or employer</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ how it works ============ -->
+<section class="block how" id="how" data-play aria-labelledby="how-title">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="kicker t-cap-12">How it works</p>
+      <h2 id="how-title">Tap Start. Drive. The log keeps itself.</h2>
+      <p>No timesheets and no odometer photos. Milestash turns each drive into a trip with a route, a distance and an estimated amount.</p>
+    </div>
+    <div class="how-grid">
+      <div class="phone-col reveal" style="--d:.1s">
+        <div class="phone" role="img" aria-label="Milestash app screens: recording a trip, the saved trip, the trip list and the monthly report">
+          <div class="screen">
+            <div class="screens">
+
+              <!-- Recording -->
+              <div class="scr on">
+                <svg class="rec-map mp" viewBox="0 0 390 440">
+                  <rect class="ground" width="390" height="440"/>
+                  <rect class="park" x="84" y="150" width="56" height="112" rx="10"/>
+                  <g class="roads">
+                    <path class="wide" d="M70 -10V450"/>
+                    <path d="M-10 280H400"/>
+                    <path d="M-10 160H400"/>
+                    <path d="M260 -10V450"/>
+                    <path d="M150 280c25-10 40-25 50-32 32-20 52-58 60-138"/>
+                    <path d="M-10 60H400"/>
+                  </g>
+                  <path class="route-glow draw" pathLength="1" d="M70 430L70 280L150 280C175 270 190 255 200 248C232 228 252 190 260 110"/>
+                  <path class="route draw" pathLength="1" d="M70 430L70 280L150 280C175 270 190 255 200 248C232 228 252 190 260 110"/>
+                  <path class="route-flow flow" d="M70 430L70 280L150 280C175 270 190 255 200 248C232 228 252 190 260 110"/>
+                  <circle class="start-pt" cx="70" cy="430" r="9"/>
+                  <circle class="car-pulse rec-pulse" cx="260" cy="110" r="8"/>
+                  <circle class="car-dot pop-svg" cx="260" cy="110" r="9"/>
+                </svg>
+                <div class="rec-top">
+                  <span class="rec-pill t-button-14"><i></i>Recording</span>
+                  <span class="rec-gps t-num-12">GPS ±6 m</span>
+                </div>
+                <div class="sheet">
+                  <div class="t-cap muted">Distance · miles</div>
+                  <div class="odo" data-tenths="129">
+                    <span class="cell" data-pow="2">0</span><span class="cell" data-pow="1">1</span><span class="cell" data-pow="0">2</span><span class="sep">.</span><span class="cell frac" data-pow="-1">9</span>
+                  </div>
+                  <div class="tiles">
+                    <div><div class="t-cap muted">Time</div><div class="t-num-17">24:51</div></div>
+                    <div><div class="t-cap muted">Speed</div><div class="t-num-17">31 mph</div></div>
+                    <div class="vt"><div class="t-cap">Est. deduction</div><div class="t-num-17">$9.03</div></div>
+                  </div>
+                  <div class="seg t-text-15-strong"><span class="on">Business</span><span>Personal</span></div>
+                  <div class="big-btn stop t-button-18"><svg viewBox="0 0 16 16"><rect width="16" height="16" rx="3"/></svg>STOP TRIP</div>
+                </div>
+              </div>
+
+              <!-- Trip saved -->
+              <div class="scr">
+                <div class="te">
+                  <div class="te-top"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></div>
+                  <div class="te-hero">
+                    <div class="te-check"><span class="ring"></span><span class="burst"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></div>
+                    <div class="t-cap muted up" style="--d:.3s;margin-top:14px">Trip saved · 28 min</div>
+                    <div class="t-odo-56 up" style="--d:.4s">14.2<span class="t-title-22 muted"> mi</span></div>
+                    <div class="te-pill t-num-14 pop" style="--d:.55s">+$9.94 est. deduction</div>
+                  </div>
+                  <div class="cardx te-places up" style="--d:.6s">
+                    <div><span class="from"></span><div><div class="t-cap muted">From</div><div class="t-text-15-strong">Home · 1120 Oak St</div></div></div>
+                    <div><span class="to"></span><div><div class="t-cap muted">To</div><div class="t-text-15-strong">Riverside Clinic, 48 Mill Rd</div></div></div>
+                  </div>
+                  <div class="t-cap muted up" style="--d:.7s;margin-top:18px">Category</div>
+                  <div class="chips up" style="--d:.75s">
+                    <span class="cat on t-text-14-strong">Business</span><span class="cat t-text-14-strong">Personal</span><span class="cat t-text-14-strong">Medical</span><span class="cat t-text-14-strong">Charity</span><span class="cat t-text-14-strong">Other</span>
+                  </div>
+                  <div class="t-cap muted up" style="--d:.8s;margin-top:16px">Purpose</div>
+                  <div class="chips up" style="--d:.85s">
+                    <span class="pur on t-text-13-strong">Client visit</span><span class="pur t-text-13-strong">Delivery</span><span class="pur t-text-13-strong">Supplies</span><span class="pur add t-text-13-strong">+ New</span>
+                  </div>
+                  <div class="te-foot">
+                    <span class="t-cap muted">Business · $0.70/mi</span>
+                    <div class="big-btn save t-button-18">SAVE TRIP</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Trips -->
+              <div class="scr">
+                <div class="tr">
+                  <div class="title-row"><span class="t-title-28">Trips</span><span class="add t-button-14">+ Add trip</span></div>
+                  <div class="search t-text-15"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>Search places or purpose</div>
+                  <div class="filters"><span class="chip sky t-text-13-strong">To classify · 3</span><span class="chip t-text-13-strong">Filter ▾</span><span class="chip t-text-13-strong">Business</span></div>
+                  <div class="day t-cap"><span>Today · Tue 24</span><span class="t-num-12">31.8 mi</span></div>
+                  <div class="swipe-wrap">
+                    <span class="under t-button-14">← Business</span>
+                    <div class="row cardx"><span class="badge new">NEW</span><div class="main"><b class="t-text-15-strong">Riverside Clinic → Office Depot</b><span class="t-text-13 muted">9:40 – 9:58 AM</span></div><div class="side t-num-16">6.1</div></div>
+                  </div>
+                  <div class="hint t-caption">Swipe right · Business &nbsp; Swipe left · Personal</div>
+                  <div class="row cardx up" style="--d:.15s"><span class="badge new">NEW</span><div class="main"><b class="t-text-15-strong">Office Depot → Home</b><span class="t-text-13 muted">10:20 – 10:44 AM</span></div><div class="side t-num-16">11.5</div></div>
+                  <div class="row cardx up" style="--d:.25s"><span class="badge biz">BIZ</span><div class="main"><b class="t-text-15-strong">Home → Riverside Clinic</b><span class="t-text-13 muted">8:42 – 9:10 AM · Client visit</span></div><div class="side"><div class="t-num-16">14.2</div><div class="t-num-12 v">+$9.94</div></div></div>
+                  <div class="day t-cap"><span>Mon 23</span><span class="t-num-12">22.0 mi</span></div>
+                  <div class="row cardx up" style="--d:.35s"><span class="badge per">PER</span><div class="main"><b class="t-text-15-strong">Home → Lakeview Gym</b><span class="t-text-13 muted">6:05 – 6:19 PM</span></div><div class="side t-num-16">5.8</div></div>
+                  <div class="row cardx up" style="--d:.45s"><span class="badge biz">BIZ</span><div class="main"><b class="t-text-15-strong">Office → Harbor Supply Co.</b><span class="t-text-13 muted">1:30 – 2:02 PM · Supplies</span></div><div class="side"><div class="t-num-16">16.2</div><div class="t-num-12 v">+$11.34</div></div></div>
+                </div>
+                <div class="tabbar t-label">
+                  <span><svg viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1Z"/></svg>Home</span>
+                  <span class="on"><svg viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg>Trips</span>
+                  <span><svg viewBox="0 0 24 24"><path d="M5 20V10M12 20V4M19 20v-7"/></svg>Reports</span>
+                  <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg>Settings</span>
+                </div>
+              </div>
+
+              <!-- Reports -->
+              <div class="scr">
+                <div class="rp">
+                  <div class="title-row"><span class="t-title-28">Reports</span><span class="month t-text-14-strong">Nov 2026 ▾</span></div>
+                  <div class="sum cardx">
+                    <div class="t-cap muted">Est. deduction</div>
+                    <div class="t-odo-44">$288.82</div>
+                    <div class="stats t-text-13"><span><b class="t-num-13">412.6</b> biz mi</span><span><b class="t-num-13">96.4</b> personal mi</span><span class="v">▲ 18%</span></div>
+                    <div class="bars">
+                      <div><i class="p" style="height:22px;--d:.1s"></i><i class="b" style="height:58px;--d:.15s"></i></div>
+                      <div><i class="p" style="height:14px;--d:.2s"></i><i class="b" style="height:86px;--d:.25s"></i></div>
+                      <div><i class="p" style="height:26px;--d:.3s"></i><i class="b" style="height:72px;--d:.35s"></i></div>
+                      <div><i class="p" style="height:18px;--d:.4s"></i><i class="b" style="height:64px;--d:.45s"></i></div>
+                    </div>
+                    <div class="weeks t-num-11"><span>W1</span><span>W2</span><span>W3</span><span>W4</span></div>
+                    <div class="legend t-caption"><span><i style="background:var(--volt-fill)"></i>Business</span><span><i style="background:var(--sky-fill)"></i>Personal</span></div>
+                  </div>
+                  <div class="table cardx up" style="--d:.3s">
+                    <div><span class="t-text-14-strong">Business</span><span class="t-num-14">412.6</span><span class="t-num-14 v">$288.82</span></div>
+                    <div><span class="t-text-14-strong">Medical</span><span class="t-num-14">18.0</span><span class="t-num-14">$3.78</span></div>
+                    <div><span class="t-text-14-strong">Personal</span><span class="t-num-14">96.4</span><span class="t-num-14 muted">—</span></div>
+                  </div>
+                  <div class="exp up" style="--d:.4s"><span class="pdf t-button-15">EXPORT PDF</span><span class="csv t-button-15">EXPORT CSV</span></div>
+                </div>
+                <div class="tabbar t-label">
+                  <span><svg viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1Z"/></svg>Home</span>
+                  <span><svg viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg>Trips</span>
+                  <span class="on"><svg viewBox="0 0 24 24"><path d="M5 20V10M12 20V4M19 20v-7"/></svg>Reports</span>
+                  <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg>Settings</span>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <ol class="steps">
+        <li class="step on reveal">
+          <h3><button type="button" aria-pressed="true">Tap Start, then drive</button></h3>
+          <p>A notification with a Stop button stays up while Milestash records. Each GPS point is saved on your phone as it arrives.</p>
+          <span class="bar" aria-hidden="true"><i></i></span>
+        </li>
+        <li class="step reveal" style="--d:.08s">
+          <h3><button type="button" aria-pressed="false">Stop and sort the trip</button></h3>
+          <p>Pick Business, Personal, Medical, Charity or Other, and a purpose like Client visit. Add tolls or parking if you paid any.</p>
+          <span class="bar" aria-hidden="true"><i></i></span>
+        </li>
+        <li class="step reveal" style="--d:.16s">
+          <h3><button type="button" aria-pressed="false">Keep every trip in one list</button></h3>
+          <p>Swipe right for Business, left for Personal. Forgot to tap Start? Add the trip by hand, or from your odometer readings.</p>
+          <span class="bar" aria-hidden="true"><i></i></span>
+        </li>
+        <li class="step reveal" style="--d:.24s">
+          <h3><button type="button" aria-pressed="false">Export the report</button></h3>
+          <p>See each month by category, then export a PDF or CSV for your accountant, your employer or your own records.</p>
+          <span class="bar" aria-hidden="true"><i></i></span>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ features ============ -->
+<section class="block" id="features" aria-labelledby="features-title">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="kicker t-cap-12">Features</p>
+      <h2 id="features-title">Everything a mileage log needs. Nothing it doesn't.</h2>
+      <p>Built for people who drive for work and claim the miles: contractors, sales reps, home care workers, realtors, delivery drivers.</p>
+    </div>
+    <div class="bento">
+      <article class="feat w4 reveal">
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l5.5-3.5Z"/></svg></div>
+        <h3>One tap to start, one to stop</h3>
+        <p>Recording runs only between Start and Stop, with a notification you can stop from at any time. Forgot to stop? Auto-stop when parked can end the trip for you.</p>
+        <div class="vis notif" aria-hidden="true">
+          <img src="assets/logo.svg" alt="" width="36" height="36">
+          <span class="app"><i></i>Milestash · now</span>
+          <span class="stopb"><svg viewBox="0 0 10 10"><rect width="10" height="10" rx="2"/></svg>STOP</span>
+          <b>Recording trip · <span class="mono">12.9 mi</span> · 24:51</b>
+        </div>
+      </article>
+      <article class="feat w2 reveal" style="--d:.08s">
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.5 3 8.5 7 10 4-1.5 7-5.5 7-10V6Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <h3>100% offline, no account</h3>
+        <p>Your trips live in a database on your phone. There is no Milestash server and nothing to sign up for.</p>
+        <div class="vis cats" aria-hidden="true">
+          <span style="--i:0">No sign-up</span><span style="--i:1">No server</span><span class="on" style="--i:2">Works offline</span>
+        </div>
+      </article>
+      <article class="feat w2 reveal">
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 7h18M3 12h12M3 17h8"/></svg></div>
+        <h3>Business or personal, with a purpose</h3>
+        <p>Tag each trip, note why you drove, and add tolls and parking. They are counted on top of the mileage.</p>
+        <div class="vis cats" aria-hidden="true">
+          <span class="on" style="--i:0">Business</span><span class="sk" style="--i:1">Personal</span><span style="--i:2">Client visit</span><span class="fee" style="--i:3">+ Tolls $4.50</span><span class="fee" style="--i:4">+ Parking $6.00</span>
+        </div>
+      </article>
+      <article class="feat w2 reveal" style="--d:.08s">
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div>
+        <h3>Rates by year</h3>
+        <p>Each trip uses the rate for its own year, so changing this year's rate never changes last year's totals.</p>
+        <div class="vis rates" aria-hidden="true">
+          <div style="--i:0"><span class="yr">2025</span><span>Business <span class="ref">Reference</span></span><span class="amt">$0.70</span></div>
+          <div style="--i:1"><span class="yr">2025</span><span>Medical <span class="ref">Reference</span></span><span class="amt">$0.21</span></div>
+          <div style="--i:2"><span class="yr">2026</span><span>Business</span><span class="amt">Your rate</span></div>
+        </div>
+        <p class="fine">Reference defaults for the US, Canada, the UK and Australia. Anywhere else, enter your own rates.</p>
+      </article>
+      <article class="feat w2 reveal" style="--d:.16s">
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></div>
+        <h3>PDF and CSV reports</h3>
+        <p>Pick a month or a range and share the file from your phone. Your home address is hidden in exports by default.</p>
+        <div class="vis files" aria-hidden="true">
+          <div class="file pdf" style="--i:0"><b>PDF</b></div>
+          <div class="file csv" style="--i:1"><b>CSV</b></div>
+          <div class="toggle">Hide home address<i></i></div>
+        </div>
+      </article>
+      <article class="feat w3 reveal">
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></div>
+        <h3>Manual trips and odometer entry</h3>
+        <p>Add a trip you didn't record, or enter start and end odometer readings and let Milestash work out the distance.</p>
+        <div class="vis manual" aria-hidden="true">
+          <div style="--i:0"><span class="k">Start</span>Odometer<span class="n">48 211.0</span></div>
+          <div style="--i:1"><span class="k">End</span>Odometer<span class="n">48 236.4</span></div>
+          <div style="--i:2"><span class="k">Distance</span>Business<span class="n v">25.4 mi</span></div>
+        </div>
+      </article>
+      <article class="feat w3 reveal" style="--d:.08s">
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z"/></svg></div>
+        <h3>Night Drive and Day themes</h3>
+        <p>A dark theme for the car at night and a light one for bright days. Follow the system or pick one.</p>
+        <div class="vis themes" aria-hidden="true">
+          <div class="theme-night"><img src="assets/logo.svg" alt="" width="36" height="36"><b>Night Drive</b><small>Default</small><i></i><i></i></div>
+          <div class="theme-day"><img src="assets/logo.svg" alt="" width="36" height="36"><b>Day</b><small>Light</small><i></i><i></i></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ month at a glance ============ -->
+<section class="block" aria-labelledby="glance-title">
+  <div class="wrap">
+    <div class="glance reveal" data-play>
+      <div>
+        <p class="kicker t-cap-12">Your month at a glance</p>
+        <h2 id="glance-title" class="sr">An example month in Milestash</h2>
+        <div class="total" data-count="288.82" data-dec="2" data-prefix="$">$288.82</div>
+        <p class="muted" style="margin-top:6px">Estimated deduction, November</p>
+        <div class="sub">
+          <span><b data-count="412.6" data-dec="1">412.6</b>business miles</span>
+          <span><b data-count="38">38</b>trips</span>
+          <span><b data-count="96.4" data-dec="1">96.4</b>personal miles</span>
+        </div>
+        <p class="fine" style="margin-top:20px">Example month. Amounts are estimates from the rates you set; the defaults are reference rates, not tax advice.</p>
+      </div>
+      <div aria-hidden="true">
+        <div class="chart">
+          <div><i class="p" style="height:22%;--i:0"></i><i class="b" style="height:52%;--i:1"></i></div>
+          <div><i class="p" style="height:14%;--i:2"></i><i class="b" style="height:78%;--i:3"></i></div>
+          <div><i class="p" style="height:26%;--i:4"></i><i class="b" style="height:64%;--i:5"></i></div>
+          <div><i class="p" style="height:18%;--i:6"></i><i class="b" style="height:58%;--i:7"></i></div>
+        </div>
+        <div class="chart-x"><span>W1</span><span>W2</span><span>W3</span><span>W4</span></div>
+        <div class="legend t-caption"><span><i style="background:var(--volt-fill)"></i>Business</span><span><i style="background:var(--sky-fill)"></i>Personal</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ privacy ============ -->
+<section class="block" id="privacy" aria-labelledby="privacy-title">
+  <div class="wrap">
+    <div class="priv-grid">
+      <div>
+        <div class="head reveal">
+          <p class="kicker t-cap-12">Privacy</p>
+          <h2 id="privacy-title">Your trips stay on your phone.</h2>
+          <p>Where you drive is personal. Milestash keeps it that way by never having a server to send it to.</p>
+        </div>
+        <ul class="promise">
+          <li class="reveal">
+            <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+            <b>No account, no server</b>
+            <span>Trips, GPS points, rates and settings are stored only on your device.</span>
+          </li>
+          <li class="reveal" style="--d:.08s">
+            <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+            <b>Location only after you tap Start</b>
+            <span>No background location, no activity recognition, no Bluetooth.</span>
+          </li>
+          <li class="reveal" style="--d:.16s">
+            <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m5.6 5.6 12.8 12.8"/></svg></span>
+            <b>No ads, nothing sold</b>
+            <span>No advertising ID, no ad tracking. Your data is never sold.</span>
+          </li>
+          <li class="reveal" style="--d:.24s">
+            <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M16 6l-4-4-4 4M12 2v13"/></svg></span>
+            <b>You decide what leaves</b>
+            <span>A report leaves your phone only when you share it yourself.</span>
+          </li>
+        </ul>
+        <a class="more reveal" href="privacy.html">Read the privacy policy <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="vault reveal" style="--d:.1s" data-play aria-hidden="true">
+        <span class="ring r1"></span><span class="ring r2"></span><span class="ring r3"></span>
+        <img class="core" src="assets/logo.svg" alt="" width="110" height="110">
+        <div class="orbit">
+          <span class="sat s1"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>Trips</span>
+          <span class="sat s2"><svg viewBox="0 0 24 24"><circle cx="12" cy="10" r="3"/><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11Z"/></svg>GPS points</span>
+          <span class="sat s3"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5"/></svg>Reports</span>
+          <span class="sat s4"><svg viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>Rates</span>
+        </div>
+        <span class="no"><svg viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.7-9h1.8a4.5 4.5 0 0 1 0 9Z"/><path d="m4 4 16 16"/></svg></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="block" id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="head center reveal">
+      <p class="kicker t-cap-12">FAQ</p>
+      <h2 id="faq-title">Questions, answered.</h2>
+    </div>
+    <div class="faq">
+      <details class="reveal">
+        <summary>Does Milestash track me all the time?</summary>
+        <div class="ans"><p>No. It uses your location only between the moment you tap Start and the moment the trip stops, and a notification stays on screen the whole time. If you forget to tap Stop, Auto-stop when parked can end the trip for you.</p></div>
+      </details>
+      <details class="reveal">
+        <summary>Does it work without an internet connection?</summary>
+        <div class="ans"><p>Yes. Recording, trips, rates and reports all work offline. Only the map on a trip's detail screen and the place names for start and end need a connection, and the trip is recorded either way.</p></div>
+      </details>
+      <details class="reveal">
+        <summary>Is the deduction amount official?</summary>
+        <div class="ans"><p>No, it is an estimate: distance times the rate you set for that kind of trip and that year. The default rates are reference values only. Check the official rate for your country and year, and ask a tax professional about your own situation.</p></div>
+      </details>
+      <details class="reveal">
+        <summary>What do I give my accountant or employer?</summary>
+        <div class="ans"><p>Export a PDF or CSV for a month or a date range and share it from your phone. Each trip lists date, start and end, purpose, distance, rate and amount, plus tolls and parking.</p></div>
+      </details>
+      <details class="reveal">
+        <summary>What happens to my trips if I change phones?</summary>
+        <div class="ans"><p>Milestash does not sync or back up to any cloud, so your trips stay on the old phone. Before you switch, export your trips as PDF or CSV and keep the files somewhere safe.</p></div>
+      </details>
+      <details class="reveal">
+        <summary>Recording stops when my screen is off. What can I do?</summary>
+        <div class="ans"><p>Some phones, especially Samsung and Xiaomi, stop apps in the background to save battery. Set Milestash's battery use to Unrestricted. The <a href="support.html#battery">support page</a> has the steps for each brand.</p></div>
+      </details>
+      <details class="reveal">
+        <summary>Is it really free?</summary>
+        <div class="ans"><p>Yes. No ads, no in-app purchases and no account.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ closing ============ -->
+<section class="block closing" id="get" aria-labelledby="get-title">
+  <div class="wrap">
+    <div class="box reveal" data-play>
+      <svg class="road" viewBox="0 0 1000 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <path class="base" d="M-40 360C200 360 260 220 500 220s320-150 560-150"/>
+        <path class="dash" d="M-40 360C200 360 260 220 500 220s320-150 560-150"/>
+        <path class="glow" pathLength="1" d="M-40 360C200 360 260 220 500 220s320-150 560-150"/>
+      </svg>
+      <img src="assets/logo.svg" alt="" width="72" height="72">
+      <h2 id="get-title">Free. No ads. No in-app purchases.</h2>
+      <p>Milestash is coming soon to Google Play, for Android 8.0 and newer.</p>
+      <a class="gplay" href="https://play.google.com/store/apps/details?id=saveit.com.tracker.milestash">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5Z" fill="currentColor"/></svg>
+        <span><small>Coming soon to</small><b>Google Play</b></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="./" aria-label="Milestash home"><img src="assets/logo.svg" alt="" width="32" height="32"><span>Milestash</span></a>
+      <p>Mileage log for Android. Questions: <a href="mailto:luan91.official@gmail.com">luan91.official@gmail.com</a></p>
+      <p>© 2026 Milestash. Google Play is a trademark of Google LLC.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
