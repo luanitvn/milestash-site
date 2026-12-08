@@ -82,7 +82,7 @@ nav.links a:hover::after, nav.links a[aria-current]::after { transform: scaleX(1
 .gplay svg { width: 30px; height: 30px; flex: none; }
 .gplay small { display: block; font: 600 11px/14px var(--font-sans); letter-spacing: .08em; text-transform: uppercase; opacity: .78; }
 .gplay b { display: block; font: 700 21px/24px var(--font-display); letter-spacing: -0.01em; }
-.soon { font-size: 14px; color: var(--ink-muted); }
+.cta-note { font-size: 14px; color: var(--ink-muted); }
 
 /* ---------- common ---------- */
 .eyebrow { display: inline-flex; align-items: center; gap: 8px; min-height: 32px; padding: 0 14px; border: 1px solid var(--line);
